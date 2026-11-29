@@ -56,12 +56,12 @@ Verza keeps itself up to date.
 - **3D covers.** Move your pointer over Now Playing and the cover moves in 3D. Windows only for now.
 - **Lossless downloads.** Save songs as FLAC, as good as the original recording.
 - **Lyrics in time.** Follow along, line by line.
-- **Made for you.** Home, mixes and Discovery radio, built from what you play.
+- **Made for you.** Home, mixes and Discovery radio, built from what you play. Signed in, Home is the same on every device.
 - **Your Sound.** See what you listen to, and get a radio of your genre.
 - **Spotify and Apple Music links.** Paste one and it opens as a playlist.
 - **Flick it over.** Flick your phone toward your screen and the song moves here.
 - **Your own music.** Files in your Music folder play right alongside everything else.
-- **And more.** A ten-band equaliser, crossfade, sleep timer, media keys, and two themes: black and stone.
+- **And more.** A ten-band equaliser, crossfade, sleep timer, media keys, two themes (black and stone), and any font you like.
 
 ---
 
@@ -86,6 +86,13 @@ No. Playing, search, radio, lyrics and downloads all work without one. Sign in t
 <br/>
 
 On your computer, in `~/.verza` (`%USERPROFILE%\.verza` on Windows). Downloads go to your Music folder. If you sign in, the login stays on your machine and is never in a backup or export.
+</details>
+
+<details>
+<summary><b>Why is there a playlist called Verza Home?</b></summary>
+<br/>
+
+When you're signed in, Verza keeps your Home's mixes in this private playlist on your YouTube account, so your computer and your phone show the same Home. Only you can see it. Delete it and Verza makes it again.
 </details>
 
 <details>
