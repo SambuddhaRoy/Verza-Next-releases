@@ -59,6 +59,7 @@ Verza keeps itself up to date.
 - **Made for you.** Home, mixes and Discovery radio, built from what you play. Signed in, Home is the same on every device.
 - **Your Sound.** See what you listen to, and get a radio of your genre.
 - **Your year in music.** See your top songs, artists and genres each December, then keep its playlists and share it.
+- **Mix like a DJ.** Each song goes into the next on the beat, with a DJ's echoes, rolls and cuts. Or just take out the silence between songs.
 - **Spotify and Apple Music links.** Paste one and it opens as a playlist.
 - **Flick it over.** Flick your phone toward your screen and the song moves here.
 - **Your own music.** Files in your Music folder play right alongside everything else.
